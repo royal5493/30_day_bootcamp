@@ -1,0 +1,19 @@
+git is used as version control and keep track of things we made changes to
+
+commands:
+git init
+-> It initializes git inside that specific folder
+git add
+-> this command adds the file to git so that the untracked files are now start being tracked
+git add -A and git add --all
+-> both command are same, both adds all new files created in that working directly to staging area
+git add *
+-> this commit only adds files that are created new in that main(master) folder, if any file is deleted it doesn't affect(stage) that file to git 
+git status
+-> it shows the track of files which are sorted of modified, deleted, new, untracked files
+touch
+-> it helps to create a new file
+echo
+-> helps to write into a file
+git reset
+-> it puts every files to untracked files (if never committed)
