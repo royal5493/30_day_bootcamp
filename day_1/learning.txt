@@ -8,7 +8,9 @@ git add
 git add -A and git add --all
 -> both command are same, both adds all new files created in that working directly to staging area
 git add *
--> this commit only adds files that are created new in that main(master) folder, if any file is deleted it doesn't affect(stage) that file to git 
+-> this commit only adds files that are created new in that main(master) folder, if any file is deleted it doesn't affect(stage) that file to git
+git add .
+-> It adds all files in that folder you are in to staging area 
 git status
 -> it shows the track of files which are sorted of modified, deleted, new, untracked files
 touch
@@ -17,3 +19,29 @@ echo
 -> helps to write into a file
 git reset
 -> it puts every files to untracked files (if never committed)
+git rm
+-> deletes files from git and local (kind of delete permanently)
+git rm -f
+-> some files cant be removed with just rm in that case -f helps to remove them forcefully
+git -cached
+-> it removes file from stage area to untracked
+git branch
+-> it lists  out every branch present In local repo
+git branch filename
+-> creates new branch with files of exact copy in which directory you are in
+git checkout branchname
+-> it switch to that branch
+git merge branchname
+-> it merging that branch into the branch you are in
+git log
+-> shows all commits history
+git log --oneline
+-> it shows all commits with comments we set
+git stash
+-> it save the changes to temporarily and shows the last commit in working area
+git stash pop
+-> it brings back the un finished work we stashed back to working area
+git remote add origin githulink
+-> it links you local repo to remote repo
+git rebase branchname
+-> it merging the branch specified till the latest commit it had to the branch we are in
